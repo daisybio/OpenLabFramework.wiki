@@ -1,0 +1,1 @@
+![Alt text](/screenshot/frontend_layout.jpg "Layout of the front-end found in OLF.")
