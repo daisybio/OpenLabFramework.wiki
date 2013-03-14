@@ -5,25 +5,25 @@ This wiki is intended to give an introduction to OpenLabFramework (OLF) for end-
 Here is an overview of covered topics:
 
 ##Introduction for end-users
-
-*[Front-end](Frontend.md)
-*Customization
-*Creating genes, vector clones and cell-line recombinants
+*
+* [Front-end](Frontend.md)
+* Customization
+* Creating genes, vector clones and cell-line recombinants
 
 ##Introduction for administrators
 
-*How to deploy OLF as LIMS solution for your lab
-*Managing users
-*General OLF settings
-*Managing master data
-*Configuration of the storage module
-*Configuration of the barcode module
+* How to deploy OLF as LIMS solution for your lab
+* Managing users
+* General OLF settings
+* Managing master data
+* Configuration of the storage module
+* Configuration of the barcode module
 
 ##Introduction for software-developers
 
-*General architecture and concepts
-*Adding a new plug-in module
-*Extend OLF's menu
-*Adding tabs to existing data objects
-*Adding operations to existing data objects
-*Creating a new add-in 
+* General architecture and concepts
+* Adding a new plug-in module
+* Extend OLF's menu
+* Adding tabs to existing data objects
+* Adding operations to existing data objects
+* Creating a new add-in 
