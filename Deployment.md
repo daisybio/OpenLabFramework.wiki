@@ -1,8 +1,6 @@
 ##Overview
 There are several ways of deploying OLF. In principal all OLF needs is a working [Java](http://www.java.com/en/download) installation together with a configured Java web server, such as [jetty](http://jetty.codehaus.org/jetty/), [glassfish](http://glassfish.java.net/) or our preferred solution [Tomcat](http://tomcat.apache.org/). [Grails](http://grails.org/), which is the foundation of OLF, compiles the entire project into a single WAR file. In Tomcat it is sufficient to copy this WAR file into its sub-folder webapps, from where the file will automatically be unpacked and the application deployed.
 
-OLF persists all data in external databases such as [MySQL](http://www.mysql.com/), [MS SQL Server](http://www.microsoft.com/en-us/sqlserver/default.aspx) or [PostgreSQL](http://www.postgresql.org/). If you don't have access to such a database you can also execute OLF with default settings where it will store all information in a file-based SQL database called [H2](http://www.h2database.com/html/main.html). See [[Application-Config]] for more information on how to configure database access.
-
 However, if you don't have access to a server or if you want to get hands on experience with a demo installation, you can also deploy OLF to CloudFoundry or use a standalone version of OLF that just depends on a Java installation (the webserver is included). This is also ideal for an initial evaluation of OLF.
 
 ##Note for Tomcat 7
@@ -21,21 +19,26 @@ and increase the corresponding limit:
 </multipart-config>
 ```
 
+##Data Persistence
+OLF persists all data in external databases such as [MySQL](http://www.mysql.com/), [MS SQL Server](http://www.microsoft.com/en-us/sqlserver/default.aspx) or [PostgreSQL](http://www.postgresql.org/). If you don't have access to such a database you can also execute OLF with default settings where it will store all information in a file-based SQL database called [H2](http://www.h2database.com/html/main.html). See [[Application-Config]] for more information on how to configure database access.
+
 ##Standalone Execution
 You can execute OpenLabFramework on any computer with a working Java installation (v. >1.6) by downloading the stand-alone version found in
 
-If you execute the JAR with the common syntax java -jar openlabframework_latest.jar Depending on your Java default memory settings, OLF might not start, because the default settings are too conservative. You can increase them for a single start using  parameters:
+In theory you can just execute the JAR with the common syntax 
+```
+java -jar openlabframework_latest.jar
+```
 
+However, depending on your Java default memory settings, OLF might not start, because the default settings are too conservative. You can increase the memory for the JVM using parameters:
+```
 java -XX:MaxPermSize=768M -Xmx1024M -jar openlabframework.jar 
-
+```
 Per default the application will start on http://localhost:8080, but if this address or port are already occupied by a different application you can just customize instance name, server address and port as follows:
-
+```
 java -XX:MaxPermSize=768M -Xmx1024M -jar openlabframework.jar OpenLabFramework localhost 9000
-
+```
 In this example, OLF can be found at http://localhost:9000/OpenLabFramework
 
 ##Cloud Deployment
-Grails based applications can be easily deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for a free account with CloudFoundry and then follow the [instructions]{http://docs.cloudfoundry.com/frameworks/java/spring/grails.html} for deploying Grails applications. You can skip the part about installing the CloudFoundry grails plugin since it is already part of OLF. Also note that the URL http://openlabframework.cloudfoundry.com is already occupied by our demo application.
-
-*Download the OLF code
-*Download and configure grails
+Grails based applications can be easily deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for a free account with CloudFoundry and then follow the [instructions](http://docs.cloudfoundry.com/frameworks/java/spring/grails.html) for deploying Grails applications. You can skip the part about installing the CloudFoundry grails plugin since it is already part of OLF. Also note that the URL http://openlabframework.cloudfoundry.com is already occupied by our demo application.
