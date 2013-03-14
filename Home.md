@@ -5,8 +5,7 @@ This wiki is intended to give an introduction to OpenLabFramework (OLF) for end-
 Here is an overview of covered topics:
 
 ##Introduction for end-users
-*
-* [Front-end](Frontend.md)
+* [[Frontend]]
 * Customization
 * Creating genes, vector clones and cell-line recombinants
 
