@@ -8,18 +8,18 @@ Here is an overview of covered topics:
 * [[Creating genes, vector clones and cell-line recombinants|Creating-Content]]
 
 ##Introduction for Administrators
-* [[Deployment|How to deploy OLF as LIMS solution for your lab]]
-* [[User-Management|Managing users]]
-* [[Admin-Settings|General OLF settings]]
-* [[Master-Data|Managing master data]]
-* [[Storage-Module|Configuration of the storage module]]
-* [[Barcode-Module|Configuration of the barcode module]]
+* [[How to deploy OLF as LIMS solution for your lab|Deployment]]
+* [[How to configure OLF before the first start|Application-Config]]
+* [[Managing users|User-Management]]
+* [[General OLF settings|Admin-Settings]]
+* [[Managing master data|Master-Data]]
+* [[Configuration of the storage module|Storage-Module]]
+* [[Configuration of the barcode module|Barcode-Module]]
 
 ##Introduction for Software Developers
-
-* [[Architecture|General architecture and concepts]]
-* [[Adding-Plug-In-Modules|Adding a new plug-in module]]
-* [[Extending-The-Menu|Extend OLF's menu]]
-* [[Adding-Tabs|Adding tabs to existing data objects]]
-* [[Adding-Operations|Adding operations to existing data objects]]
-* [[Creating-Addins|Creating a new add-in]]
+* [[General architecture and concepts|Architecture]]
+* [[Adding a new plug-in module|Adding-Plug-In-Modules]]
+* [[Extend OLF's menu|Extending-The-Menu]]
+* [[Adding tabs to existing data objects|Adding-Tabs]]
+* [[Adding operations to existing data objects|Adding-Operations]]
+* [[Creating a new add-in|Creating-Addins]]
