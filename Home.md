@@ -7,6 +7,7 @@ Here is an overview of covered topics:
 * [[Customization]]
 * [[Creating content|Creating-Content]]
 * [[Projects]]
+* [[Storage]]
 
 ##Introduction for Administrators
 * [[How to deploy OLF as LIMS solution for your lab|Deployment]]
@@ -24,3 +25,4 @@ Here is an overview of covered topics:
 * [[Adding tabs to existing data objects|Adding-Tabs]]
 * [[Adding operations to existing data objects|Adding-Operations]]
 * [[Creating a new add-in|Creating-Addins]]
+* [[Customizing the storage module|Storage-module-customization]]
