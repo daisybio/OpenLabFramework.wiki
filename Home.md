@@ -6,6 +6,7 @@ Here is an overview of covered topics:
 * [[Frontend]]
 * [[Customization]]
 * [[Creating genes, vector clones and cell-line recombinants|Creating-Content]]
+* [[Projects]]
 
 ##Introduction for Administrators
 * [[How to deploy OLF as LIMS solution for your lab|Deployment]]
