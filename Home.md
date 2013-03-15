@@ -5,7 +5,7 @@ Here is an overview of covered topics:
 ##Introduction for End-users
 * [[Frontend]]
 * [[Customization]]
-* [[Creating genes, vector clones and cell-line recombinants|Creating-Content]]
+* [[Creating content|Creating-Content]]
 * [[Projects]]
 
 ##Introduction for Administrators
