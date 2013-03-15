@@ -1,29 +1,25 @@
-#Welcome to the OpenLabFramework wiki!
-
-This wiki is intended to give an introduction to OpenLabFramework (OLF) for end-users, administrators and software developers interested in extending or customizing OpenLabFramework. The end-user and administrator parts focus on currently supported use-cases as they are currently found within the NanoCAN center at the University of Southern Denmark. 
+This wiki is intended to give an introduction to OpenLabFramework (OLF) for end-users, administrators and software developers interested in extending or customizing OpenLabFramework. The end-user and administrator parts has its focus on currently supported use-cases as they are currently found within the NanoCAN center at the University of Southern Denmark. 
 
 Here is an overview of covered topics:
 
-##Introduction for end-users
+##Introduction for End-users
+* [[Frontend]]
+* [[Customization]]
+* [[Creating genes, vector clones and cell-line recombinants|Creating-Content]]
 
-*[Front-end](Frontend.md)
-*Customization
-*Creating genes, vector clones and cell-line recombinants
+##Introduction for Administrators
+* [[How to deploy OLF as LIMS solution for your lab|Deployment]]
+* [[How to configure OLF before the first start|Application-Config]]
+* [[Managing users|User-Management]]
+* [[General OLF settings|Admin-Settings]]
+* [[Managing master data|Master-Data]]
+* [[Configuration of the storage module|Storage-Module]]
+* [[Configuration of the barcode module|Barcode-Module]]
 
-##Introduction for administrators
-
-*How to deploy OLF as LIMS solution for your lab
-*Managing users
-*General OLF settings
-*Managing master data
-*Configuration of the storage module
-*Configuration of the barcode module
-
-##Introduction for software-developers
-
-*General architecture and concepts
-*Adding a new plug-in module
-*Extend OLF's menu
-*Adding tabs to existing data objects
-*Adding operations to existing data objects
-*Creating a new add-in 
+##Introduction for Software Developers
+* [[General architecture and concepts|Architecture]]
+* [[Adding a new plug-in module|Adding-Plug-In-Modules]]
+* [[Extend OLF's menu|Extending-The-Menu]]
+* [[Adding tabs to existing data objects|Adding-Tabs]]
+* [[Adding operations to existing data objects|Adding-Operations]]
+* [[Creating a new add-in|Creating-Addins]]
