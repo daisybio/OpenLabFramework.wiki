@@ -1,4 +1,4 @@
-![text](screenshots/frontend_layout.jpg)
+![OLF Layout](screenshots/frontend_layout.jpg)
 
 ##Top
 On the top of the page, right below the OLF logo you will find the menu that can be extended by any module part of OLF. Next to the menu you find a logout link, as well as a search field, which allows full text search  and makes instantaneous suggestions for your query.
