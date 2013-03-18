@@ -15,4 +15,4 @@ OLF makes use of the standard .label XML format offered by Dymo. Suitable (empty
 * dataOne, dataTwo, and dataThree: These are filled with sample information automatically. Software developers can customize the content here by [[modifying the toBarcode() method of the respective domain classes|The-Barcode-Module-And-Domain-Classes]].
 * text: This field is used for additional text entered by the user. In CellLineData it is reserved for the passage number.
 
-You can find an example with some more descriptions [[here|Label-Example].
+You can find an example with some more descriptions [[here|Label-Example]].
