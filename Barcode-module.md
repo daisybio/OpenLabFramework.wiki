@@ -16,3 +16,19 @@ OLF makes use of the standard .label XML format offered by Dymo. Suitable (empty
 * text: This field is used for additional text entered by the user. In CellLineData it is reserved for the passage number.
 
 You can find an example with some more descriptions [[here|Label-Example]].
+
+##Configure Barcode Module in OLF
+
+Before the barcode module can be used, it needs to be configured by an administrator in the front-end. Several things need to be specified:
+
+###Supported Types
+The barcode module in OLF is designed to be flexible in terms of the supported domain classes. In order to allow OLF to include other types of data than the default types Gene, VectorCombination and CellLineData, some knowledge about domain classes is necessary. The configuration for different domain classes is achieved by creating a corresponding entry under *supported types* (see screen-shot). The full name of the domain class needs to be known. The short name is usually the actual name of the class (without package description) starting with a small letter. The type letter property should be a unique two letter code, which will be part of the barcode.
+
+###Barcode Sites
+The barcode site can be used to distinguish the origin of a certain barcode label. For example, it can state in which cell-culture or laboratory a certain label was created. Similar to the supported types option, a two-letter unique identification code has to be chosen. At least one barcode site has to be specified to allow for the creation of barcode labels.
+
+###Barcode Labels
+Finally, a layout for a barcode needs to be given. An example can be found [[here|Label-Example]]. When creating a label you can freely define the type, e.g. QR-Code, a name and the xml code used for creating the label. Just copy and paste the xml code to this field. 
+
+###Testing 
+In order to test the barcode module make sure you have activated the barcode add-in (also see [[Customization]]) and followed all instructions above. Now you can browse to a supported domain class and create a barcode within the add-in as demonstrated in [[Barcode-Labels]].
