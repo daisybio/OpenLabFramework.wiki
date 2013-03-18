@@ -24,6 +24,8 @@ Before the barcode module can be used, it needs to be configured by an administr
 ###Supported Types
 The barcode module in OLF is designed to be flexible in terms of the supported domain classes. In order to allow OLF to include other types of data than the default types Gene, VectorCombination and CellLineData, some knowledge about domain classes is necessary. The configuration for different domain classes is achieved by creating a corresponding entry under *supported types* (see screen-shot). The full name of the domain class needs to be known. The short name is usually the actual name of the class (without package description) starting with a small letter. The type letter property should be a unique two letter code, which will be part of the barcode.
 
+![Supported types for barcode labels in OLF](screenshots/barcode_supported_types.jpg)
+
 ###Barcode Sites
 The barcode site can be used to distinguish the origin of a certain barcode label. For example, it can state in which cell-culture or laboratory a certain label was created. Similar to the supported types option, a two-letter unique identification code has to be chosen. At least one barcode site has to be specified to allow for the creation of barcode labels.
 
