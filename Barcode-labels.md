@@ -4,7 +4,7 @@ This tutorial assumes that an administrator has already [[configured|Barcode-mod
 
 As you can see in the figure above, a CellLineData object is shown in the main view-port. On the right side (red box) is the barcode addin which at this point has switched from scan- to print-mode. You can switch back to scan mode by clicking on the respective button. The barcode label addin can assume different states that are depicted below:
 
-![Different states of the barcode label addin in OLF](screenshots/barcode_states.jpg)
+![Different states of the barcode label addin in OLF](screenshots/barcode_addin_states.jpg)
 
 ##Scan Mode
 In scan mode you can paste a barcode ID to get to a sample quickly. You can also paste barcode IDs through the quick search field at the top-right corner of OLF. Barcode IDs can be read using regular USB-barcode scanner, which will usually work as a keyboard and automatically type the ID to the text field when selected.
