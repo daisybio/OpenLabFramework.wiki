@@ -8,6 +8,7 @@ Here is an overview of covered topics:
 * [[Creating content|Creating-Content]]
 * [[Projects]]
 * [[Storage]]
+* [[Barcode-Labels]]
 
 ##Introduction for Administrators
 * [[How to deploy OLF as LIMS solution for your lab|Deployment]]
