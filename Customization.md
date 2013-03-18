@@ -7,4 +7,4 @@ Here you can select a language for the front-end. OLF provides support for multi
 
 ![Selecting addins in OLF](screenshots/user_settings.jpg)
 
-For the right column of the [[layout|Frontend] you can choose how many and which addins should be displayed. For each slot you can select from a list of all addins defined within OLF. [[Each OLF module can provide additional addins|Creating-addins]].
+For the right column of the [[layout|Frontend]] you can choose how many and which addins should be displayed. For each slot you can select from a list of all addins defined within OLF. [[Each OLF module can provide additional addins|Creating-addins]].
