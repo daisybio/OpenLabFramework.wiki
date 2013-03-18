@@ -1,4 +1,4 @@
-This is an example of a label template as it is understood by both, Dymo software and OLF.
+This is an example of a label template as it is understood by both, Dymo software and OLF. The template is a modified version of a DTCR-2000 template provided by [DivBio](http://www.divbio.com/dymo).
 
 ![Example for a label in OLF](screenshots/label_example.jpg)
 
