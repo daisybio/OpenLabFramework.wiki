@@ -1,4 +1,4 @@
-Add-ins are located on the right-hand side of the layout. Which add-ins are displayed can be defined by each user together with their order of appearance under.
+Add-ins are located on the right-hand side of the layout. Which add-ins are displayed can be defined by each user together with their order of appearance under [[Customization]].
 
 ![OLF Layout](screenshots/frontend_layout.jpg)
 
