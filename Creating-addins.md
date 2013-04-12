@@ -38,7 +38,7 @@ Add-ins are displayed independent of the domain object is currently displayed in
 <div id="barcodeCreator"/>
 <script type="text/javascript">
     var updateBarcodeAddin = function (type, args, me) {
-        ${remoteFunction(params: "\'name=\'+args[0]+\'&className=\'+args[1]+\'&id=\'+args[2]", controller:"barcode", action:"renderBarcodeCreator", update:[success: "barcodeCreator", failure: "barcodeCreator"])}
+        ${remoteFunction(params: "...", controller:"barcode", action:"renderBarcodeCreator", update:[success: "barcodeCreator", failure: "barcodeCreator"])}
     };
 
     olfEvHandler.bodyContentChangedEvent.subscribe(updateBarcodeAddin, this);
