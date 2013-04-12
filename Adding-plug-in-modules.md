@@ -1,4 +1,4 @@
-OLF modules are more or less identical to grails plug-ins. The only difference is that developers implementing an OLF module are aware of the concepts for [[extending OLF's menu|Extending-The-Menu]], [[adding tabs or|Adding-Tabs]] [[adding operations|Adding-Operations]] to existing data objects, as well as for [[creating new add-ins|Creating-Addins]].
+OLF can be extended with new functionality in a modular fashion. This could be anything, from a data analyis module for next-gen sequencing data to a cookbook for your favourite lab cake. OLF modules are more or less identical to grails plug-ins. The only difference is that developers implementing an OLF module are aware of the concepts for [[extending OLF's menu|Extending-The-Menu]], [[adding tabs or|Adding-Tabs]] [[adding operations|Adding-Operations]] to existing data objects, as well as for [[creating new add-ins|Creating-Addins]].
 
 This being said, we want to go step by step through the creation of a new very simplistic OLF module for lab stock management.
 
@@ -50,10 +50,14 @@ class StockItem extends DataObject{
     String name
     String alternativeName
     String description
-    boolean order
+    boolean orderSoon
 
     String toString(){
         name
+    }
+
+    static mapping = {
+        table 'olfStockItem'
     }
 
     static constraints = {
@@ -61,7 +65,7 @@ class StockItem extends DataObject{
 }
 ```
 
-Now we should also a controller class. Instead of adding controller with generate-controller (the way it's normally done), we just create one from hand. Add a new class StockItemController.groovy to grails-app/controllers:
+It should be noted that mapping a table name explicitly is necessary in OLF in contrast to ordinary grails applications. The reason for this lies in the hierarchical class structure of OLF, which is based on inheritance. Now we should also a controller class. Instead of adding controller with generate-controller (the way it's normally done), we just create one from hand. Add a new class StockItemController.groovy to grails-app/controllers:
 
 ```groovy
 package org.openlab.stock
@@ -81,7 +85,7 @@ class StockItemController {
     def scaffold = true
 
     def listStockItemsToOrder(){
-        def stockItemsToOrder = StockItem.findAllByOrder(true)
+        def stockItemsToOrder = StockItem.findAllByOrderSoon(true)
         
         render view: "list", model: [stockItemInstanceList: stockItemsToOrder, stockItemInstanceTotal: stockItemsToOrder.size()]
     }
@@ -133,5 +137,7 @@ Let's look at the result of our hard work and start the web application. Switch 
 ```
 grails run-app
 ```
+
+![OpenLabStocks example](screenshots/olfstocks.png)
 
 The beauty of grails and OLF is that scaffolding code handles both the database interaction and CRUD interactions without any additional work. Of course you'll have to invest a little more in order to get more complicated things done. However, all is possible since the hidden complexity of the underlying frameworks is at your finger tips.
