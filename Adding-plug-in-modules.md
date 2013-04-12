@@ -133,3 +133,5 @@ Let's look at the result of our hard work and start the web application. Switch 
 ```
 grails run-app
 ```
+
+The beauty of grails and OLF is that scaffolding code handles both the database interaction and CRUD interactions without any additional work. Of course you'll have to invest a little more in order to get more complicated things done. However, all is possible since the hidden complexity of the underlying frameworks is at your finger tips.
