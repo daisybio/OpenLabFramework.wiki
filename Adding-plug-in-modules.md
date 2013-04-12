@@ -31,3 +31,104 @@ grails.plugin.location.attachments = "../OpenLabAttachments"
 grails.plugin.location.stock = "../OpenLabStock"
 ```
 
+##Adding some functionality
+Our new module needs to get a data entity of its own to keep track of the different chemicals etc. we want to manage. We therefore switch back to the OpenLabStock folder where we introduce a new domain class called StockItem:
+
+```groovy
+grails create-domain-class org.openlab.stock.StockItem
+```
+
+StockItem is a typical domain object and needs a little work:
+
+```groovy
+package org.openlab.stock
+
+import org.openlab.main.DataObject
+
+class StockItem extends DataObject{
+
+    String name
+    String alternativeName
+    String description
+    boolean order
+
+    String toString(){
+        name
+    }
+
+    static constraints = {
+    }
+}
+```
+
+Now we should also a controller class. Instead of adding controller with generate-controller (the way it's normally done), we just create one from hand. Add a new class StockItemController.groovy to grails-app/controllers:
+
+```groovy
+package org.openlab.stock
+
+class StockItemController {  
+    def scaffold = true
+}
+```
+
+That's all? Yes, that's all. You are welcome to use generate-controller anyway to have the typical CRUD methods in here, but this comes at some disadavantages: You'll add redundancy, you'll loose clarity, and you'll have to propagate any changes in the scaffolding code to all classes that have their customized CRUD methods. What you should do however, is adding further methods to the controller, for instance:
+
+```
+package org.openlab.stock
+
+class StockItemController {
+
+    def scaffold = true
+
+    def listStockItemsToOrder(){
+        def stockItemsToOrder = StockItem.findAllByOrder(true)
+        
+        render view: "list", model: [stockItemInstanceList: stockItemsToOrder, stockItemInstanceTotal: stockItemsToOrder.size()]
+    }
+}
+```
+
+We just added an additional action to the method that lists only stock items that need to be ordered. We don't even have to create a new view since we can just re-use the existing list view with a custom model. 
+
+##Add OpenLabStock to the menu
+OpenLabStock is already fully functional. However, no-one can use it unless it can be reached via the menu.  We therefore add a MenuModule. Place this file under grails-app/modules
+
+```groovy
+package org.openlab.module.menu
+
+import groovy.xml.MarkupBuilder
+import org.openlab.module.MenuModule
+
+class StockMenuModule implements MenuModule{
+
+    def getPriority()
+    {
+        6
+    }
+
+    def getMenu()
+    {
+        def writer = new StringWriter()
+        def xml = new MarkupBuilder(writer)
+        def controller = "stockItem"
+
+        xml.root
+                {
+                    submenu(label: 'Lab Stocks')
+                            {
+                                menuitem(controller: controller, action: 'create', label: 'Create new Lab Stock')
+                                menuitem(controller: controller, action: 'list', label: 'List Lab Stocks')
+                            }
+                }
+
+        return writer.toString()
+    }
+}
+```
+
+##First Results
+Let's look at the result of our hard work and start the web application. Switch to the OpenLabFrontend folder and execute
+
+```
+grails run-app
+```
