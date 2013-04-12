@@ -118,6 +118,7 @@ class StockMenuModule implements MenuModule{
                             {
                                 menuitem(controller: controller, action: 'create', label: 'Create new Lab Stock')
                                 menuitem(controller: controller, action: 'list', label: 'List Lab Stocks')
+                                menuitem(controller: controller, action: 'listStockItemsToOrder', label: 'List Lab Stocks that need ordering')
                             }
                 }
 
