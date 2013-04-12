@@ -30,6 +30,7 @@ class GeneLegendAddinModule implements AddinModule{
 	"gene-tracker"
  }
 }
+```
 
 Add-ins are displayed independent of the domain object is currently displayed in the main panel. However, it might be cool to adapt the content of the add-in flexibly depending on what the user can see in the main panel. Such dynamic interactions are easily possible on the java-script level of the application thanks to a messaging system. An example: The barcode add-in displays a field where a barcode can be entered. If a user switches to a domain object that is known to be "printable" (see [[]]), it will switch to a printing view template. This is achieved using the aforementioned messaging system together with a remote Ajax call:
 
