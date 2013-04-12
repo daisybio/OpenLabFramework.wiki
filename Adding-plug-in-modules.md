@@ -20,3 +20,14 @@ In the next step we want to add the OpenLabBackend Module to our plug-in to have
 ```
 grails.plugin.location.backend = "../OpenLabBackend"
 ```
+
+In the same way we integrate our new OpenLabStock module within OpenLabFrontend:
+```
+grails.plugin.location.backend = "../OpenLabBackend"
+grails.plugin.location.geneTracker = "../GeneTracker"
+grails.plugin.location.storage = "../Storage"
+grails.plugin.location.barcode = "../OpenLabBarcode"
+grails.plugin.location.attachments = "../OpenLabAttachments"
+grails.plugin.location.stock = "../OpenLabStock"
+```
+
