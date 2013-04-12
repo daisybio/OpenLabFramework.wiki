@@ -2,7 +2,7 @@ Operations are content modules that will be rendered in a separate box in the "v
 
 ![Show view of a gene in OLF](screenshots/gene_show_1.jpg)
 
-This kind of content module is slightly more complicated than a menu module, because it is more flexible. Operations can be rendered for all or only for specific domain objects. Furthermore, different templates can be defined for different domain objects. Like all content modules the class has to be placed under grails-app/modules. Operations, as well as Tab content modules need to implement the interface Module.
+This kind of content module is slightly more complicated than a menu module, because it is more flexible. Operations can be rendered for all or only for specific domain objects. Furthermore, different templates can be defined for different domain objects. Like all content modules the class has to be placed under grails-app/modules. Operations, as well as Tab content modules need to implement the interface Module and the class name needs to end in Module.
 
 Let's look at an example:
 
