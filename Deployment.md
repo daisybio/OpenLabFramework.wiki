@@ -41,6 +41,9 @@ java -XX:MaxPermSize=768M -Xmx1024M -jar openlabframework.jar OpenLabFramework l
 In this example, OLF can be found at http://localhost:9000/OpenLabFramework
 
 ##Cloud Deployment
+
+Important Note: CloudFoundry services are now offered by Pivotal who have changed their service entirely. In theory, deployment is just as simple as before, but the grails plugin for deploying to cloudfoundry needs to be updated first. Meanwhile apps can be pushed using the ruby cf client, but it seems as the support for grails is currently more or less experimental. We have thus moved our demo application to eApps. The new URL is http://www.nanocan.dk/openlabframework/demo with user 'admin' and password 'demo0815'. We will update this page with instructions for eApps and hopefully also for the new version of cloudfoundry shortly.
+
 Grails based applications can be easily deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for a free account with CloudFoundry and then follow the [instructions](http://docs.cloudfoundry.com/frameworks/java/spring/grails.html) for deploying Grails applications. You can skip the part about installing the CloudFoundry grails plugin since it is already part of OLF. Also note that the URL http://openlabframework.cloudfoundry.com is already occupied by our demo application. Similar to a local deployment, OLF will probably fail to start due to memory limitations. Use the following commands for pushing OLF successfully:
 
 ``` groovy
