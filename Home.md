@@ -1,5 +1,7 @@
 This wiki is intended to give an introduction to OpenLabFramework (OLF) for end-users, administrators, as well as software developers interested in extending or customizing OpenLabFramework. The end-user and administrator parts has its focus on currently supported use-cases as they are currently found within the NanoCAN center at the University of Southern Denmark. 
 
+A demo version of this LIMS can be found at http://www.nanocan.dk/openlabframework/demo (login 'admin' and password 'demo0815'). Note: the previous link openlabframework.cloudfoundry.org does not work anymore since we were forced to change the provider.
+
 Here is an overview of covered topics:
 
 ##Introduction for End-users
