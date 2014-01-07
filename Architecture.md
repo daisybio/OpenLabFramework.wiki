@@ -8,7 +8,7 @@ The back-end of OLF introduces two base classes called MasterDataObject and Data
 
 How this model is applied to the individual modules in OLF can probably be understood best by looking at the UML diagrams of the domain classes:
 
-* [[UML diagram of the storage module|UML-storage]]
+* ![UML diagram of the storage module|UML-storage](screenshots/UML_storage.png){:target="_blank"}
 * [[UML diagram of the genetracker module|UML-genetracker]]
 * [[UML diagram of the barcode module|UML-barcode]]
 * [[Final UML diagram of the frontend|UML-frontend]]
