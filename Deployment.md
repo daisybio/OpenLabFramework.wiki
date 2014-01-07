@@ -42,18 +42,14 @@ In this example, OLF can be found at http://localhost:9000/OpenLabFramework
 
 ##Cloud Deployment
 
-Important Note: CloudFoundry services are now offered by Pivotal who have changed their service entirely. In theory, deployment is just as simple as before, but the grails plugin for deploying to cloudfoundry needs to be updated first. Meanwhile apps can be pushed using the ruby cf client, but it seems as the support for grails is currently more or less experimental. We have thus moved our demo application to eApps. The new URL is http://www.nanocan.dk/openlabframework/demo with user 'admin' and password 'demo0815'. We will update this page with instructions for eApps and hopefully also for the new version of cloudfoundry shortly.
+Grails based applications can be deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for an account with CloudFoundry and then follow the [instructions](http://docs.cloudfoundry.com/frameworks/java/spring/grails.html) and (http://docs.cloudfoundry.com/docs/dotcom/getting-started.html) for deploying a Grails applications. Similar to a local deployment, OLF will probably fail to start due to memory limitations. Make sure you configure your cloud instance with at least 1.5 GB of total memory. Use the following commands for pushing OLF successfully:
 
-Grails based applications can be easily deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for a free account with CloudFoundry and then follow the [instructions](http://docs.cloudfoundry.com/frameworks/java/spring/grails.html) for deploying Grails applications. You can skip the part about installing the CloudFoundry grails plugin since it is already part of OLF. Also note that the URL http://openlabframework.cloudfoundry.com is already occupied by our demo application. Similar to a local deployment, OLF will probably fail to start due to memory limitations. Use the following commands for pushing OLF successfully:
-
-``` groovy
-//-Dgrails.env="cloud" is optional for changing the environment to "cloud"
-//cloud environment needs to be defined in the configuration file
-
-//increase memory size to 1G (2G is max), don't start immediately since we need to change JAVA_OPTS
-grails -Dgrails.env="cloud" cf-push --memory=1G --no-start
-grails -Dgrails.env="cloud" cf-env-add JAVA_OPTS "-Xmx1024m -XX:MaxPermSize=512m -XX:+CMSClassUnloadingEnabled"
-grails -Dgrails.env="cloud" cf-start
+``` 
+cf push --no-start
+cf set-env --no-restart <yourapp> JAVA_OPTS " -XX:MaxPermSize=512m -Xmx1024m -Dhttp.port=\$VCAP_APP_PORT"
+cf start
 ```
 
 one last NOTE: The deployment does currently fail if the database migration plugin is enabled. Remove it from BuildConfig.groovy for successful deployment (http://jira.grails.org/browse/GPCLOUDFOUNDRY-52).
+
+An alternative to cloudfoundry is [[eApps|http://www.eapps.com/applications/groovy-and-grails-hosting.php]]. Here you have full control over a virtual machine allowing you to deploy OLF to a tomcat instance. Although many of the necessary steps are part of the web interface, some manual tweaking will be necessary. Follow the guide for server installation above.

@@ -1,0 +1,1 @@
+![UML diagram of the storage module|UML-storage](screenshots/UML_storage.png)
