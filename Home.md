@@ -12,6 +12,7 @@ Here is an overview of covered topics:
 * [[Storage]]
 * [[Barcode-Labels]]
 * [[File-Attachments]]
+* [[Mobile usage]]
 
 ##Introduction for Administrators
 * [[How to deploy OLF as LIMS solution for your lab|Deployment]]
