@@ -36,7 +36,7 @@ java -XX:MaxPermSize=768M -Xmx1024M -jar openlabframework.jar
 ```
 Per default the application will start on http://localhost:8080, but if this address or port are already occupied by a different application you can just customize instance name, server address and port as follows:
 ```
-java -XX:MaxPermSize=768M -Xmx1024M -jar openlabframework.jar OpenLabFramework localhost 9000
+java -XX:MaxPermSize=768M -Xmx1024M -jar standalone-1.2.jar context=OpenLabFramework host=localhost port=9000
 ```
 In this example, OLF can be found at http://localhost:9000/OpenLabFramework
 
