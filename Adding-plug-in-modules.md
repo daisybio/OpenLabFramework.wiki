@@ -6,32 +6,18 @@ This being said, we want to go step by step through the creation of a new very s
 The creation of a grails plug-in is very well described in the [grails user documentation] (http://grails.org/doc/latest/guide/plugins.html#creatingAndInstallingPlugins). We will assume that you have configured grails correctly.
 
 ```groovy
-grails create-plugin OpenLabStocks
+grails create-plugin modules/OpenLabStocks
 ```
 
 A new folder OpenLabStocks will appear that contains all you need to get started except of a few things.
 
-You need to manually create a folder for the content modules OLF will need later under grails-app/
+You need to manually create a folder for the content modules OLF will need later under modules/your-plug-in/grails-app/
 
 ![creating a folder for modules](screenshots/create_folder_modules.png)
 
-In the next step we want to add the OpenLabBackend Module to our plug-in to have the necessary interfaces and base functionality available for us. We therefore add the plug-in dependency to the BuildConfig.groovy found under grails-app/conf
+OpenLabFramework will automatically load all plug-ins found in the modules folder. Therefore you can control which plug-ins to add to your installation by removing folders you don't want to use. You should, however, keep at least OpenLabBackend, since it provides the essential base functionality.
 
-```
-grails.plugin.location.backend = "../OpenLabBackend"
-```
-
-In the same way we integrate our new OpenLabStock module within OpenLabFrontend:
-```
-grails.plugin.location.backend = "../OpenLabBackend"
-grails.plugin.location.geneTracker = "../GeneTracker"
-grails.plugin.location.storage = "../Storage"
-grails.plugin.location.barcode = "../OpenLabBarcode"
-grails.plugin.location.attachments = "../OpenLabAttachments"
-grails.plugin.location.stock = "../OpenLabStock"
-```
-
-##Adding some functionality
+##Adding new functionality
 Our new module needs to get a data entity of its own to keep track of the different chemicals etc. we want to manage. We therefore switch back to the OpenLabStock folder where we introduce a new domain class called StockItem:
 
 ```groovy
