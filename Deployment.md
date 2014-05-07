@@ -40,6 +40,9 @@ java -XX:MaxPermSize=768M -Xmx1024M -jar standalone-1.2.jar context=OpenLabFrame
 ```
 In this example, OLF can be found at http://localhost:9000/OpenLabFramework
 
+##Deployment on Microsoft Windows
+Payman Tohidifar was kind enough to write up how OLF can be deployed on a Microsoft Windows installation. See [[Deployment-on-Microsoft-Windows]].
+
 ##Cloud Deployment
 
 Grails based applications can be deployed to [CloudFoundry](http://www.cloudfoundry.com/). CloudFoundry is a cloud-based service that offers you to run Java web-applications. The approach is relatively effortless compared to other solutions. You have to clone OLF from github and install the latest version of [Grails](http://www.grails.org). Register for an account with CloudFoundry and then follow the [instructions](http://docs.cloudfoundry.com/frameworks/java/spring/grails.html) and (http://docs.cloudfoundry.com/docs/dotcom/getting-started.html) for deploying a Grails applications. Similar to a local deployment, OLF will probably fail to start due to memory limitations. Make sure you configure your cloud instance with at least 1.5 GB of total memory. Use the following commands for pushing OLF successfully:
