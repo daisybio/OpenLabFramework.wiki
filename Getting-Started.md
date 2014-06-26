@@ -18,7 +18,6 @@ Open a new console, which then should be aware of gvm and install grails. Note t
 
 Now you can cd into the repository's directory and start the app:
 
-```cd OpenLabFramework```
 ```grails run-app```
 
 During the first run all dependency will be downloaded from maven repositories. This will take quite a while. If everything compiles successfully, grails will start on http://localhost:8080/OpenLabFramework creating a local java file based database with default user (user: admin, password: demo0815). In order to get started with development you might want to set up a real database backend. For this you need to learn how to [configure OLF](Application-config).
