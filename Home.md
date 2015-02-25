@@ -22,6 +22,7 @@ Here is an overview of covered topics:
 * [[Managing master data|Master-Data]]
 * [[Configuration of the storage module|Storage-Module]]
 * [[Configuration of the barcode module|Barcode-Module]]
+* [[AppAccessTokens]]
 
 ##Introduction for Software Developers
 * [[General architecture and concepts|Architecture]]
@@ -32,3 +33,4 @@ Here is an overview of covered topics:
 * [[Creating a new add-in|Creating-Addins]]
 * [[Customizing the storage module|Storage-module-customization]]
 * [[Security features|Security]]
+* [[RESTful-webservice]]
