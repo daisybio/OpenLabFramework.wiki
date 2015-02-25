@@ -25,6 +25,7 @@ Here is an overview of covered topics:
 * [[AppAccessTokens]]
 
 ##Introduction for Software Developers
+* [[How to get started with development|Getting-Started]]
 * [[General architecture and concepts|Architecture]]
 * [[Adding a new plug-in module|Adding-Plug-In-Modules]]
 * [[Extend OLF's menu|Extending-The-Menu]]
