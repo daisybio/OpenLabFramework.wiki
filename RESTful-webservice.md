@@ -11,7 +11,7 @@ Usage: https://.../restful/search?query=${query}&type=${type}&token=${token}
 - token: required. Needs to be created by an administrator first.
 
 Example:
-https://10.141.32.19/OpenLabFramework/restful/search?query=Hewl&type=gene&token=0750ab92-c412-459d-aee3-d7612d009024
+https://130.225.157.237//OpenLabFramework/restful/search?query=Hewl&type=gene&token=0750ab92-c412-459d-aee3-d7612d009024
 
 Output:
 ```json
@@ -60,7 +60,7 @@ Usage: https://.../restful/search?id=${id}&token=${token}
 - id: required. DataObject id
 - token: required. 
 
-Example: https://10.141.32.19/OpenLabFramework/restful/get?id=25&token=0750ab92-c412-459d-aee3-d7612d009024
+Example: https://130.225.157.237/OpenLabFramework/restful/get?id=25&token=0750ab92-c412-459d-aee3-d7612d009024
 
 Output:
 
