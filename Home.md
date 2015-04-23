@@ -12,6 +12,7 @@ Here is an overview of covered topics:
 * [[Storage]]
 * [[Barcode-Labels]]
 * [[File-Attachments]]
+* [[Electronic-Laboratory-Notebook]]
 * [[Mobile usage]]
 
 ##Introduction for Administrators
