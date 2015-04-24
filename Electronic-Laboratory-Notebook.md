@@ -34,14 +34,29 @@ To sign a note, go to the "show" page for the note which should be signed. Click
 ![Finalize note](screenshots/notes_finalize.png)
 If this is the first time the user tries to sign a note, the user will be redirected to a page for generating keys which is used to secure the signing of a note. For security reasons, the user is prompted to enter the users password to generate the keys.
 ![Generate keys](screenshots/notes_generate_keys.png)
-After the key generation or if keys are generated previously the user is directed to a page for signing the note. Here the password needs to be confirmed and a user is choosen as supervisor for this note.
+After the key generation or if keys are previously generated the user is directed to a page for signing the note. Here the password needs to be confirmed and a user is choosen as supervisor for this note.
 ![Author note signing](screenshots/notes_sign_note_author.png)
 When signing the note by clicking "Sign note" the user is redirected to the "show" page and the note is locked from editing, deletion and signing.
 ![Author signed note](screenshots/notes_valid_author_signature.png)
 Each time one goes to the "show" page for a signed note the signatures for the note is validated. It will show a green check icon if the signature is valid and a red cross icon if the signature is invalid. The supervisor signature will also show a red cross if the supervisor hasn't signed the note yet.
 
+##Sign note (supervisor)
+When a user is selected as supervisor for a note the note will appear in the list of notes which the user needs to sign. This list is accessable from the "Notes" dropdown where the menu item is "List notes I need to sign".
+![List notes for signing](screenshots/notes_list_notes_need_sign_supervisor.png)
+Clicking "show" on a note will direct the user to the "show" page for the note. Here the user can click "Sign note" in order to sign a note. Again the user will be prompted to generate keys if this is the first note the user signs.
+After this the user is asked to confirm the users password. The note is then actually signed by clicking "Sign note".
+![Supervisor signed note](screenshots/notes_supervisor_signed_note.png)
+After the supervisor has signed the note, a green check icon will appear on the "show" page just as when an author signed the note. Again the supervisors signature is validated each time the note is shown.
 
+##Add projects
+From the "show" page the user can add several project to the note.
+![Add to project](screenshots/notes_add_to_project.png)
+Select the project which should be added to the note and click "Add to". The project is now listed just above this dropdown with a button labeled "Remove" which removes the project from the note if clicked. Several project can be added to a note by choosing another project in the dropdown and click "Add to" again.
 
-
-
-
+##Add samples
+From the "show" page the user can add several samples to the note.
+![Add to project](screenshots/notes_add_to_samples.png)
+Select the sample which should be added to the note and click "Add to". The sample is now listed just above this dropdown with a button labeled "Remove" which removes the sample from the note if clicked. Several samples can be added to a note by choosing another sample in the dropdown and click "Add to" again.
+Once a note is linked to a sample the note is listed when viewing the sample. In this exmaple cell line data sample was linked to the note. In the "List Cell Line Data" view which is found under the "Cell Line Data" menu, a list of cell line data is shown. Click on "show" on the sample which was linked to the note and scroll to the buttom of the page where a and click on the "Notes" tab as shown in the image below:
+![Add to project](screenshots/notes_samples_linked.png)
+This will show all notes which are linked to this sample.
