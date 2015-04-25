@@ -60,3 +60,39 @@ Select the sample which should be added to the note and click "Add to". The samp
 Once a note is linked to a sample the note is listed when viewing the sample. In this exmaple cell line data sample was linked to the note. In the "List Cell Line Data" view which is found under the "Cell Line Data" menu, a list of cell line data is shown. Click on "show" on the sample which was linked to the note and scroll to the buttom of the page where a and click on the "Notes" tab as shown in the image below:
 ![Add to project](screenshots/notes_samples_linked.png)
 This will show all notes which are linked to this sample.
+
+##Upload attachment
+
+##Share notes
+In the same way as notes a linked to projects and samples a note can be shared with other users.
+In the "show" page for a note there is a dropdown for selecting users to share this note with. Select a user and click "Add to".
+![Share note](screenshots/notes_share_note.png)
+After the note is shared the other user, to which the note has been shared, can find the note under "Notes" and "List notes shared with me". Click on "show" on the shared note to see it:
+![Shared note](screenshots/notes_shared_userb.png)
+
+##List types
+In the "Notes" dropdown menu there are different types of list the user can choose. "List own notes" will list the notes to which the user is the author. "List notes shared with me" will list all notes which is shared with the user. "List notes signed as supervisor" will show all notes which the user has signed as supervisor. "List notes I need to sign" lists all the notes where the user is selected as supervisor and the user has not yet signed the note as supervisor.
+
+##Create notebook
+ELN notes can be grouped together in a notebook. A notebook is created by going to "List notebooks" from the "Notes" menu.
+![Shared note](screenshots/notes_list_notebooks.png)
+On this page the user will choose notes to put into this notebook, which users this notebook is shared with and a title of the notebook.
+![Shared note](screenshots/notes_create_notebook.png)
+After clicking "Create" the notebook is created and the user is redirected to the "show" page for this notebook.
+
+##Add new note to notebook
+
+##Add existing note to notebook
+
+##Browse notebook
+
+##Export note
+After a note is created it can be exported from the "show" page for the note.
+Click on "Download note as docx" or "Download note as pdf" to download a Word Document or PDF with the content of the note.
+![Shared note](screenshots/notes_export_note.png)
+
+##Print note
+During creation and after creation of a note the user can print a note. This can be done from the text field either on the "create" page or the "show" page of a note. 
+![Shared note](screenshots/notes_print_note.png)
+##Search for notes
+
