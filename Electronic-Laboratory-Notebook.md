@@ -62,9 +62,9 @@ Once a note is linked to a sample the note is listed when viewing the sample. In
 This will show all notes which are linked to this sample.
 
 ##Upload attachment
-From the "show" page for a note, the user can upload files which will be attached to this note.
-![Share note](screenshots/notes_upload.png)
-Files which have been attached to a note is viewable and editable from the bottom of the "show" page in the Attachment tab:
+From the "show" page for a note, the user can upload files which will be attached to this note.  
+![Share note](screenshots/notes_upload.png)  
+Files which have been attached to a note is viewable and editable from the bottom of the "show" page in the Attachment tab:  
 ![Share note](screenshots/notes_attachments.png)
 
 ##Share notes
