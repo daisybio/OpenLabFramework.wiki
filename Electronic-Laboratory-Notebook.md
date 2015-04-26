@@ -62,6 +62,10 @@ Once a note is linked to a sample the note is listed when viewing the sample. In
 This will show all notes which are linked to this sample.
 
 ##Upload attachment
+From the "show" page for a note, the user can upload files which will be attached to this note.
+![Share note](screenshots/notes_upload.png)
+Files which have been attached to a note is viewable and editable from the bottom of the "show" page in the Attachment tab:
+![Share note](screenshots/notes_attachments.png)
 
 ##Share notes
 In the same way as notes a linked to projects and samples a note can be shared with other users.
@@ -94,5 +98,7 @@ Click on "Download note as docx" or "Download note as pdf" to download a Word Do
 ##Print note
 During creation and after creation of a note the user can print a note. This can be done from the text field either on the "create" page or the "show" page of a note. 
 ![Shared note](screenshots/notes_print_note.png)
-##Search for notes
 
+##Search for notes
+Notes are searchable from the search field at the top of OLF above the menu. Here the user can search for a title or a keyword within the content of a note and the search function will find the notes with this keyword in it.
+![Shared note](screenshots/notes_search.png)
