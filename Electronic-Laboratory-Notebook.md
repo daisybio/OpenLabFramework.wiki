@@ -62,20 +62,20 @@ Once a note is linked to a sample the note is listed when viewing the sample. In
 This will show all notes which are linked to this sample.
 
 ##Upload attachment
-From the "show" page for a note, the user can upload files which will be attached to this note.  
+From the "show" page for a note, the user can upload files which will be attached to this note. IMPORTANT NOTE: the file upload functionality has been disabled in the demo application for security reasons! 
 ![Share note](screenshots/notes_upload.png)  
 Files which have been attached to a note is viewable and editable from the bottom of the "show" page in the Attachment tab:  
 ![Share note](screenshots/notes_attachments.png)
 
 ##Share notes
-In the same way as notes a linked to projects and samples a note can be shared with other users.
+In the same way as notes are linked to projects and samples, a note can be shared with other users.
 In the "show" page for a note there is a dropdown for selecting users to share this note with. Select a user and click "Add to".
 ![Share note](screenshots/notes_share_note.png)
-After the note is shared the other user, to which the note has been shared, can find the note under "Notes" and "List notes shared with me". Click on "show" on the shared note to see it:
+Users can find notes that have been shared with them under "Notes" and "List notes shared with me". Click on "show" on the shared note to see it:
 ![Shared note](screenshots/notes_shared_userb.png)
 
 ##List types
-In the "Notes" dropdown menu there are different types of list the user can choose. "List own notes" will list the notes to which the user is the author. "List notes shared with me" will list all notes which is shared with the user. "List notes signed as supervisor" will show all notes which the user has signed as supervisor. "List notes I need to sign" lists all the notes where the user is selected as supervisor and the user has not yet signed the note as supervisor.
+In the "Notes" dropdown menu there are different types of lists the user can choose from. "List own notes" will list the notes the user has authored. "List notes shared with me" will list all notes shared with the user. "List notes signed as supervisor" will show all notes the user signed as supervisor. "List notes I need to sign" lists all the notes, where the user is selected as supervisor and did not yet sign.
 
 ##Filter lists
 The four list types mentioned in the previous section includes the ability to filter notes.
@@ -85,7 +85,7 @@ Notes are filterable at the top of the list page. Here one can filter notes by a
 ##Create notebook
 ELN notes can be grouped together in a notebook. A notebook is created by going to "List notebooks" from the "Notes" menu.
 ![Shared note](screenshots/notes_list_notebooks.png)
-On this page the user will choose notes to put into this notebook, which users this notebook is shared with and a title of the notebook.
+On this page, the user will choose notes to be added to this particular notebook. Moreover, the user can share this notebook with other users and define the title of the notebook.
 ![Shared note](screenshots/notes_create_notebook.png)
 After clicking "Create" the notebook is created and the user is redirected to the "show" page for this notebook.
 
@@ -111,7 +111,7 @@ During creation and after creation of a note the user can print a note. This can
 ![Shared note](screenshots/notes_print_note.png)
 
 ##Search for notes
-Notes are searchable from the search field at the top of OLF above the menu. Here the user can search for a title or a keyword within the content of a note and the search function will find the notes with this keyword in it.
+Notes are searchable from the search field at the top of OLF above the menu. Here, the user can search for the title or any words that appear in a note (full text search).
 ![Shared note](screenshots/notes_search.png)
 
 ##Publish
