@@ -85,10 +85,16 @@ On this page the user will choose notes to put into this notebook, which users t
 After clicking "Create" the notebook is created and the user is redirected to the "show" page for this notebook.
 
 ##Add new note to notebook
+To add a new note to an existing notebook, go to the "List notebooks" and click "show" on the notebook.  
+![Shared note](screenshots/notes_add_new_notebook.png)  
+Then click "Add new note" which will redirect to the page for creating a note. After the note is created in the usual way described in previous sections, the note is added to the notebook.
 
 ##Add existing note to notebook
+To add an existing note to a notebook, go to the "show" page for the notebook as in the previous section. Click on "Edit Notebook" and in the "Notes" field, type the title of the note you want to add(autocomplete will help remembering the whole title). When all notes are selected click "Update" and the notebook now contains the selected notes.
 
 ##Browse notebook
+When several notes are added to the notebook, the user can browse these easily from the "show" page of the notebook as shown here:
+![Shared note](screenshots/notes_browse_notebook.png)
 
 ##Export note
 After a note is created it can be exported from the "show" page for the note.
@@ -102,3 +108,7 @@ During creation and after creation of a note the user can print a note. This can
 ##Search for notes
 Notes are searchable from the search field at the top of OLF above the menu. Here the user can search for a title or a keyword within the content of a note and the search function will find the notes with this keyword in it.
 ![Shared note](screenshots/notes_search.png)
+
+##Publish
+Notes are now publishable after is has been finalized. After the author has signed the note the note is now in the status "final". The user can now publish the note to all users by clicking "Make note available to all users".
+ ![Shared note](screenshots/notes_publish.png)
