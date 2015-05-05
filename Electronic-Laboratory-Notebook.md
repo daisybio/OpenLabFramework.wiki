@@ -77,6 +77,11 @@ After the note is shared the other user, to which the note has been shared, can 
 ##List types
 In the "Notes" dropdown menu there are different types of list the user can choose. "List own notes" will list the notes to which the user is the author. "List notes shared with me" will list all notes which is shared with the user. "List notes signed as supervisor" will show all notes which the user has signed as supervisor. "List notes I need to sign" lists all the notes where the user is selected as supervisor and the user has not yet signed the note as supervisor.
 
+##Filter lists
+The four list types mentioned in the previous section includes the ability to filter notes.
+![Shared note](screenshots/notes_filter.png)  
+Notes are filterable at the top of the list page. Here one can filter notes by author, supervisor, last modifier, project and creation date interval.
+
 ##Create notebook
 ELN notes can be grouped together in a notebook. A notebook is created by going to "List notebooks" from the "Notes" menu.
 ![Shared note](screenshots/notes_list_notebooks.png)
