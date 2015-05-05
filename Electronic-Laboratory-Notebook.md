@@ -80,7 +80,7 @@ In the "Notes" dropdown menu there are different types of lists the user can cho
 ##Filter lists
 The four list types mentioned in the previous section includes the ability to filter notes.
 ![Shared note](screenshots/notes_filter.png)  
-Notes are filterable at the top of the list page. Here one can filter notes by author, supervisor, last modifier, project and creation date interval.
+Notes are filterable at the top of the list page. Here one can filter notes by author, supervisor, last modifier, project and creation, updated, finalized or signed date interval.
 
 ##Create notebook
 ELN notes can be grouped together in a notebook. A notebook is created by going to "List notebooks" from the "Notes" menu.
