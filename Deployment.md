@@ -1,5 +1,13 @@
 ##Overview
-There are several ways of deploying OLF. In principal all OLF needs is a working [Java](http://www.java.com/en/download) installation together with a configured Java web server, such as [jetty](http://jetty.codehaus.org/jetty/), [glassfish](http://glassfish.java.net/) or our preferred solution [Tomcat](http://tomcat.apache.org/). [Grails](http://grails.org/), which is the foundation of OLF, compiles the entire project into a single WAR file. In Tomcat it is sufficient to copy this WAR file into its sub-folder webapps, from where the file will automatically be unpacked and the application deployed. The WAR file can be downloaded from the releases page of this github repository.
+There are several ways of deploying OLF. The simplest way to get started is to use the [Docker](http://www.docker.com) virtualization software. If you have a working docker installation on your linux installation (or via [Boot2Docker](http://boot2docker.io) on Windows or MacOS), all you need to start the latest version of OLF is to run 
+
+```sudo docker run -i -t -p 80:8080 nanocan/openlabframework```
+
+Subsequently, you can access the application via your browser at ```http://localhost/OpenLabFramework```
+Note 1: You have to make the virtual machine needed to run docker accessible (network settings) and that you have to replace 'localhost' with the IP address of the virtual machine.
+Note 2: Data is persisted within the docker container. This means when the container stops for whatever reason or is deleted by the user, the data is gone. If you are interested in a production deployment of OLF via docker contact us and we will figure out the details.
+
+For a production environment, you will currently have to look into a regular deployment scenario. In principal all OLF needs is a working [Java 6 or 7](http://www.java.com/en/download) installation (Java 8 is currently not supported) together with a configured Java web server, such as [jetty](http://jetty.codehaus.org/jetty/), [glassfish](http://glassfish.java.net/) or our preferred solution [Tomcat](http://tomcat.apache.org/). [Grails](http://grails.org/), which is the foundation of OLF, compiles the entire project into a single WAR file. In Tomcat it is sufficient to copy this WAR file into its sub-folder webapps, from where the file will automatically be unpacked and the application deployed. The WAR file can be downloaded from the releases page of this github repository.
 
 However, if you don't have access to a server or if you want to get hands on experience with a demo installation, you can also deploy OLF to CloudFoundry or use a standalone version of OLF that just depends on a Java installation (the webserver is included). This is also ideal for an initial evaluation of OLF.
 
