@@ -16,7 +16,7 @@ Open a new console, which then should be aware of gvm and install grails. Note t
 
 ```gvm install grails 2.2.5```
 
-Now you can cd into the repository's directory and start the app:
+Now you can cd into the repository's directory and start the app. Note that grails depends on an installed java development kit (JDK). Having a java runtime environment (JRE) installed is NOT sufficient:
 
 ```grails run-app```
 
