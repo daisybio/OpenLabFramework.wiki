@@ -1,7 +1,19 @@
 ##Overview
-There are several ways of deploying OLF. The simplest way to get started is to use the [Docker](http://www.docker.com) virtualization software. If you have a working docker installation on your linux installation (or via [Boot2Docker](http://boot2docker.io) on Windows or MacOS), all you need to start the latest version of OLF is to run 
+There are several ways of deploying OLF. The simplest way to get started is to use the [Docker](http://www.docker.com) virtualization software. 
 
-```sudo docker run -i -t -p 80:8080 nanocan/openlabframework```
+### Docker deployment on Windows or MacOS
+
+Docker is a light-weight virtualization software that allows you to run containerized software without the overhead of the operating system as it is the case for other common virtualization software such as VirtualBox. However, to achieve this, docker uses unique linux functions (such as ckernels). Since this is a serious limitation, efforts have been made to make this technology available for Windows and MacOS (ironically through using VirtualBox in the background). Even though the development is not yet complete, the current solution already works well to deploy a demo installation of OpenLabFramework without the troubles of setting up Java correctly. 
+
+Detailled instructions can be found here: [[How-to-run-a-private-demo-installation-of-OpenLabFramework-on-Windows-or-MacOS-using-docker]]
+
+### Docker deployment on Linux
+
+If you have a working docker installation on your linux installation, all you need to do is run the following commands:
+```
+sudo docker pull nanocan/openlabframework
+sudo docker run -i -t -p 80:8080 nanocan/openlabframework
+```
 
 Subsequently, you can access the application via your browser at ```http://localhost/OpenLabFramework```
 Note 1: You have to make the virtual machine needed to run docker accessible (network settings) and that you have to replace 'localhost' with the IP address of the virtual machine.
